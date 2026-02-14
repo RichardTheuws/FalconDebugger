@@ -1,0 +1,143 @@
+/**
+ * FalconDebugger Admin Styles
+ */
+
+/* Priority badges */
+.falcon-priority {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.falcon-priority-critical {
+    background: #dc3232;
+    color: #fff;
+}
+
+.falcon-priority-high {
+    background: #f56e28;
+    color: #fff;
+}
+
+.falcon-priority-medium {
+    background: #ffb900;
+    color: #1d2327;
+}
+
+.falcon-priority-low {
+    background: #72aee6;
+    color: #fff;
+}
+
+/* Status badges */
+.falcon-status {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.falcon-status-new {
+    background: #dcdcde;
+    color: #1d2327;
+}
+
+.falcon-status-in_progress {
+    background: #f0c33c;
+    color: #1d2327;
+}
+
+.falcon-status-resolved {
+    background: #46b450;
+    color: #fff;
+}
+
+.falcon-status-declined {
+    background: #787c82;
+    color: #fff;
+}
+
+.falcon-status-needs_info {
+    background: #72aee6;
+    color: #fff;
+}
+
+/* Detail view */
+.falcon-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.falcon-detail-main .card,
+.falcon-detail-sidebar .card {
+    padding: 16px 20px;
+    margin-bottom: 16px;
+}
+
+.falcon-detail-main .card h2,
+.falcon-detail-sidebar .card h2 {
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #dcdcde;
+}
+
+.falcon-description {
+    line-height: 1.6;
+}
+
+.falcon-agent-response {
+    background: #f0f0f1;
+    padding: 12px;
+    border-radius: 4px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-size: 13px;
+}
+
+.falcon-meta-table {
+    width: 100%;
+}
+
+.falcon-meta-table th {
+    text-align: left;
+    padding: 6px 8px 6px 0;
+    font-weight: 600;
+    white-space: nowrap;
+    vertical-align: top;
+    width: 100px;
+}
+
+.falcon-meta-table td {
+    padding: 6px 0;
+    word-break: break-all;
+}
+
+/* Comments */
+.falcon-comment {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.falcon-comment:last-child {
+    border-bottom: none;
+}
+
+.falcon-comment-date {
+    color: #787c82;
+    font-size: 12px;
+    margin-left: 8px;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+    .falcon-detail-grid {
+        grid-template-columns: 1fr;
+    }
+}

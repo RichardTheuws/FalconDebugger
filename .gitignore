@@ -1,0 +1,18 @@
+# Environment
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Agent runtime
+agent/logs/
+agent/.lock
+agent/.state/
