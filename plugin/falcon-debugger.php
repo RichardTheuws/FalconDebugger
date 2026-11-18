@@ -3,7 +3,7 @@
  * Plugin Name: FalconDebugger
  * Plugin URI:  https://github.com/RichardTheuws/FalconDebugger
  * Description: Autonomous feedback-to-fix pipeline. Users report bugs via widget → CLI agent polls → Claude Code fixes → PR created automatically.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      Richard Theuws
  * Author URI:  https://theuws.com
  * License:     GPL-2.0-or-later
@@ -15,14 +15,14 @@
  * Network:     true
  *
  * Inspired by Joost de Valk's autonomous feedback pipeline at Rondo Club.
- * https://joost.blog/autonomous-feedback-to-fix/
+ * https://joost.blog/autonomous-feedback-agent/
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'FALCON_VERSION', '1.0.0' );
+define( 'FALCON_VERSION', '1.0.1' );
 define( 'FALCON_PLUGIN_FILE', __FILE__ );
 define( 'FALCON_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'FALCON_PLUGIN_URL', plugin_dir_url( __FILE__ ) );

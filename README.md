@@ -2,7 +2,7 @@
 
 Autonomous feedback-to-fix pipeline for WordPress. Users report bugs via a widget, a CLI agent polls for new feedback, pipes it to Claude Code for autonomous fixes, and creates pull requests automatically.
 
-**Inspired by [Joost de Valk](https://joost.blog/autonomous-feedback-to-fix/)'s autonomous feedback pipeline at Rondo Club.** See [CREDITS.md](CREDITS.md) for full attribution.
+**Inspired by [Joost de Valk](https://joost.blog/autonomous-feedback-agent/)'s autonomous feedback pipeline at Rondo Club.** See [CREDITS.md](CREDITS.md) for full attribution.
 
 ## How It Works
 
@@ -191,4 +191,4 @@ GPL-2.0-or-later. See [LICENSE](LICENSE).
 
 See [CREDITS.md](CREDITS.md) for full attribution.
 
-FalconDebugger is inspired by [Joost de Valk](https://joost.blog/autonomous-feedback-to-fix/)'s autonomous feedback pipeline at Rondo Club.
+FalconDebugger is inspired by [Joost de Valk](https://joost.blog/autonomous-feedback-agent/)'s autonomous feedback pipeline at Rondo Club.

@@ -5,6 +5,12 @@ All notable changes to FalconDebugger will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-11-18
+
+### Fixed
+- Link to Joost de Valk's write-up pointed to a page that no longer exists; it now points to
+  "Building an Autonomous Feedback Agent" (README, CREDITS and plugin header).
+
 ## [1.0.0] - 2026-02-14
 
 ### Added

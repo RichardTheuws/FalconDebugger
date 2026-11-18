@@ -12,7 +12,7 @@ FalconDebugger is directly inspired by **Joost de Valk**'s autonomous feedback-t
 
 His implementation lives within the Rondo Club WordPress theme. FalconDebugger extracts this pattern into a standalone, open-source WordPress plugin with added multisite and multilanguage support.
 
-Read Joost's original write-up: [https://joost.blog/autonomous-feedback-to-fix/](https://joost.blog/autonomous-feedback-to-fix/)
+Read Joost's original write-up: [https://joost.blog/autonomous-feedback-agent/](https://joost.blog/autonomous-feedback-agent/)
 
 ## Author
 
